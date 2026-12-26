@@ -1,0 +1,32 @@
+{
+  "name": "dxf-layer-audit",
+  "version": "1.0.0",
+  "description": "Zero-dependency TypeScript parser and CLI for auditing AutoCAD/ArchiCAD DXF files: layers, unused layers, total lengths, closed areas, and CSV export.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "dxf-layer-audit": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "check-types": "tsc --noEmit",
+    "test": "node --test tests/*.test.ts",
+    "demo": "node src/cli.ts samples/floorplan.dxf"
+  },
+  "keywords": [
+    "dxf",
+    "autocad",
+    "archicad",
+    "cad",
+    "layers",
+    "typescript",
+    "cli"
+  ],
+  "author": "Oleksii <prostohapka@gmail.com>",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
